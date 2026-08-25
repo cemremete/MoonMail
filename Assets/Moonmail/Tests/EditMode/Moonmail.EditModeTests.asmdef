@@ -1,0 +1,23 @@
+{
+  "name": "Moonmail.EditModeTests",
+  "rootNamespace": "Moonmail.Tests",
+  "references": [
+    "Moonmail.Runtime",
+    "Moonmail.Editor",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

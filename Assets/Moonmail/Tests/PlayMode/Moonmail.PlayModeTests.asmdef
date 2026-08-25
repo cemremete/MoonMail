@@ -1,0 +1,21 @@
+{
+  "name": "Moonmail.PlayModeTests",
+  "rootNamespace": "Moonmail.Tests",
+  "references": [
+    "Moonmail.Runtime",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

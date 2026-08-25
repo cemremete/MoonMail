@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Oo]bj/
+
+# Build outputs
+[Bb]uild/
+[Bb]uilds/
+[Bb]uilds*/
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash and local cache files
+sysinfo.txt
+*.stackdump
+*.tmp
+*.bak
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80aaa993f8162de45bf69f0d0f0034a5, type: 3}
+  m_Name: MoonmailInputSettings
+  m_EditorClassIdentifier: Moonmail.Runtime::Moonmail.MoonmailInputSettings
+  defaultInputActions: {fileID: -944628639613478452, guid: be3859de52f4dd344812d49262ae8c33, type: 3}
+  playerActionMap: Player
+  uiActionMap: UI
+  moveAction: Move
+  interactAction: Interact
